@@ -17,7 +17,7 @@ Our team was given a picture with different shapes, and our task was to create a
 - Kira Tsivyna - Presentation / Coding
 
 ## Links
-[![Static Badge](https://img.shields.io/badge/Open%20the%20project%20in%20Colab%20-%20%23F9AB00?style=flat&logo=google%20colab&logoColor=%23F9AB00&labelColor=red)](https://colab.research.google.com/github/ivan-lytv/uni_project/blob/main/project.ipynb)
+[![Static Badge](https://img.shields.io/badge/Open%20the%20project%20in%20Colab%20-%20%23F9AB00?style=flat&logo=google%20colab&logoColor=%23F9AB00&labelColor=red)](https://colab.research.google.com/drive/1iCckXbTn_MQIxhUPURXQQOHH13VmyK3D?usp=sharing)
 
 [GeoGebra visualisation](https://www.geogebra.org/calculator/nhm3jrm4)
 
